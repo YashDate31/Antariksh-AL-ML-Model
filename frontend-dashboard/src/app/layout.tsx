@@ -1,0 +1,35 @@
+import type { Metadata } from "next";
+import { Inter, Space_Grotesk } from "next/font/google";
+import "./globals.css";
+
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin"],
+});
+
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space",
+  subsets: ["latin"],
+});
+
+export const metadata: Metadata = {
+  title: "Bharatiya Antariksh Hackathon - ISRO",
+  description: "AQI Prediction & HCHO Hotspot Detection Dashboard",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html
+      lang="en"
+      className={`${inter.variable} ${spaceGrotesk.variable} antialiased h-full`}
+    >
+      <body className="min-h-full flex flex-col bg-white text-slate-800 selection:bg-blue-500/30">
+        {children}
+      </body>
+    </html>
+  );
+}

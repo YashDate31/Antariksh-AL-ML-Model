@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large model files (optional — uncomment if too large for GitHub)
+# backend/models/xgboost_aqi_v2.json
+
+# GeoTIFF data files (large binary rasters)
+# Uncomment these if the .tif files are too large for your repo
+# backend/data_pipeline/*.tif
+
+# Agent / AI config
+.agents/
+AGENTS.md
+CLAUDE.md
+
+# Lock files (keep package-lock.json, exclude others)
