@@ -2,7 +2,6 @@
 
 **Surface Air Quality Index Prediction for India Using Satellite Data and Machine Learning**
 
-Built for the Bharatiya Antariksh Hackathon 2026 -- Problem Statement 3
 
 ---
 
